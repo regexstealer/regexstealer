@@ -1,3 +1,5 @@
+# Python 3.8+ required
+
 HiPart==1.0.5
 ipython==7.34.0
 joblib==1.0.1
